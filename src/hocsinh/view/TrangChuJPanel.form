@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <NonVisualComponents>
+    <Component class="javax.swing.JTextField" name="jTextField1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jTextField1"/>
+      </Properties>
+    </Component>
+  </NonVisualComponents>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel2" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel2" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel2">
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                  <Component id="jPanel3" max="32767" attributes="0"/>
+                  <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                  <Component id="jPanel6" max="32767" attributes="0"/>
+                  <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                  <Component id="jPanel7" max="32767" attributes="0"/>
+              </Group>
+              <Component id="jPanel1" alignment="0" pref="831" max="32767" attributes="0"/>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="1" max="-2" attributes="0">
+                      <Component id="jPanel3" max="32767" attributes="0"/>
+                      <Component id="jPanel6" max="32767" attributes="0"/>
+                      <Component id="jPanel7" max="32767" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                  <Component id="jPanel1" max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JPanel" name="jPanel3">
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
+                <LineBorder/>
+              </Border>
+            </Property>
+          </Properties>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton1" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton1" alignment="0" pref="138" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JButton" name="jButton1">
+              <Properties>
+                <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                  <Color blue="0" green="0" red="ff" type="rgb"/>
+                </Property>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="18" style="1"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="Danh s&#xe1;ch h&#x1ecd;c sinh"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton1ActionPerformed"/>
+              </Events>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel6">
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
+                <LineBorder/>
+              </Border>
+            </Property>
+          </Properties>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton2" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton2" alignment="1" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JButton" name="jButton2">
+              <Properties>
+                <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                  <Color blue="cc" green="cc" red="0" type="rgb"/>
+                </Property>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="18" style="1"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="M&#xd4;N H&#x1ecc;C"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton2ActionPerformed"/>
+              </Events>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel7">
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
+                <LineBorder/>
+              </Border>
+            </Property>
+          </Properties>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton3" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jButton3" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JButton" name="jButton3">
+              <Properties>
+                <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                  <Color blue="0" green="ff" red="ff" type="rgb"/>
+                </Property>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="18" style="1"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="H&#x1ecc;C K&#x1ef2;"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton3ActionPerformed"/>
+              </Events>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel1">
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <Component id="jLabel1" max="32767" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="jScrollPane1" min="-2" pref="621" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="jLabel1" alignment="0" pref="380" max="32767" attributes="0"/>
+                  <Component id="jScrollPane1" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+              <Properties>
+                <Property name="horizontalScrollBarPolicy" type="int" value="31"/>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTextArea" name="jTextArea1">
+                  <Properties>
+                    <Property name="editable" type="boolean" value="false"/>
+                    <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                      <Color blue="cc" green="cc" red="cc" type="rgb"/>
+                    </Property>
+                    <Property name="columns" type="int" value="20"/>
+                    <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                      <Font name="Segoe UI" size="18" style="3"/>
+                    </Property>
+                    <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                      <Color blue="33" green="33" red="0" type="rgb"/>
+                    </Property>
+                    <Property name="rows" type="int" value="5"/>
+                    <Property name="text" type="java.lang.String" value="Qu&#x1ea3;n l&#xfd; h&#x1ecd;c sinh l&#xe0; m&#x1ed9;t qu&#xe1; tr&#xec;nh quan tr&#x1ecd;ng trong l&#x129;nh v&#x1ef1;c gi&#xe1;o d&#x1ee5;c, &#xa;nh&#x1eb1;m &#x111;&#x1ea3;m b&#x1ea3;o m&#xf4;i tr&#x1b0;&#x1edd;ng h&#x1ecd;c t&#x1ead;p an to&#xe0;n v&#xe0; hi&#x1ec7;u qu&#x1ea3; cho t&#x1ea5;t c&#x1ea3; h&#x1ecd;c&#xa; sinh. C&#xf4;ng vi&#x1ec7;c c&#x1ee7;a ng&#x1b0;&#x1edd;i qu&#x1ea3;n l&#xfd; h&#x1ecd;c sinh bao g&#x1ed3;m vi&#x1ec7;c theo d&#xf5;i v&#xe0; &#xa;h&#x1ed7; tr&#x1ee3; s&#x1ef1; ph&#xe1;t tri&#x1ec3;n c&#x1ee7;a h&#x1ecd;c sinh, gi&#x1ea3;i quy&#x1ebf;t c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; li&#xea;n quan &#x111;&#x1ebf;n &#xa;h&#xe0;nh vi, th&#xfa;c &#x111;&#x1ea9;y s&#x1ef1; gi&#xe1;c tham gia c&#x1ee7;a h&#x1ecd;c sinh v&#xe0;o c&#xe1;c ho&#x1ea1;t &#x111;&#x1ed9;ng&#xa; ngo&#x1ea1;i kh&#xf3;a, v&#xe0; h&#x1ee3;p t&#xe1;c v&#x1edb;i ph&#x1ee5; huynh, gi&#xe1;o vi&#xea;n &#x111;&#x1ec3; x&#xe2;y d&#x1ef1;ng m&#x1ed9;t m&#xf4;i &#xa; tr&#x1b0;&#x1edd;ng h&#x1ecd;c t&#x1ead;p t&#xed;ch c&#x1ef1;c. B&#x1eb1;ng c&#xe1;ch &#xe1;p d&#x1ee5;ng c&#xe1;c ph&#x1b0;&#x1a1;ng ph&#xe1;p qu&#x1ea3;n l&#xfd; &#xa;hi&#x1ec7;u qu&#x1ea3;, ng&#x1b0;&#x1edd;i qu&#x1ea3;n l&#xfd; h&#x1ecd;c sinh kh&#xf4;ng ch&#x1ec9; gi&#xfa;p h&#x1ecd;c sinh ph&#xe1;t huy t&#x1ed1;i&#xa; &#x111;a ti&#x1ec1;m n&#x103;ng c&#x1ee7;a m&#xec;nh m&#xe0; c&#xf2;n g&#xf3;p ph&#x1ea7;n x&#xe2;y d&#x1ef1;ng v&#x103;n h&#xf3;a h&#x1ecd;c &#x111;&#x1b0;&#x1edd;ng&#xa; l&#xe0;nh m&#x1ea1;nh v&#xe0; b&#x1ec1;n v&#x1eef;ng. &#x110;&#x1ec3; th&#x1ef1;c hi&#x1ec7;n t&#x1ed1;t c&#xf4;ng t&#xe1;c qu&#x1ea3;n l&#xfd; h&#x1ecd;c sinh, &#xa;ng&#x1b0;&#x1edd;i qu&#x1ea3;n l&#xfd; c&#x1ea7;n c&#xf3; nh&#x1eef;ng k&#x1ef9; n&#x103;ng giao ti&#x1ebf;p v&#xe0; l&#x1eaf;ng nghe t&#x1ed1;t, hi&#x1ec3;u&#xa; r&#xf5; t&#xe2;m l&#xfd; c&#x1ee7;a h&#x1ecd;c sinh &#x111;&#x1ec3; c&#xf3; nh&#x1eef;ng bi&#x1ec7;n ph&#xe1;p can thi&#x1ec7;p ph&#xf9; h&#x1ee3;p. H&#x1ecd;&#xa; c&#x169;ng c&#x1ea7;n th&#x1b0;&#x1edd;ng xuy&#xea;n t&#x1ed5; ch&#x1ee9;c c&#xe1;c ho&#x1ea1;t &#x111;&#x1ed9;ng gi&#xe1;o d&#x1ee5;c k&#x1ef9; n&#x103;ng s&#x1ed1;ng,&#xa; r&#xe8;n luy&#x1ec7;n tinh th&#x1ea7;n &#x111;&#x1ed3;ng &#x111;&#x1ed9;i v&#xe0; tr&#xe1;ch nhi&#x1ec7;m x&#xe3; h&#x1ed9;i cho h&#x1ecd;c sinh. &#xa;Ngo&#xe0;i ra, vi&#x1ec7;c s&#x1eed; d&#x1ee5;ng c&#xf4;ng ngh&#x1ec7; th&#xf4;ng tin trong qu&#x1ea3;n l&#xfd; h&#x1ecd;c sinh&#xa; ng&#xe0;y c&#xe0;ng tr&#x1edf; n&#xea;n ph&#x1ed5; bi&#x1ebf;n, gi&#xfa;p theo d&#xf5;i ti&#x1ebf;n &#x111;&#x1ed9; h&#x1ecd;c t&#x1ead;p, h&#xe0;nh vi v&#xe0; &#xa;c&#xe1;c th&#xf4;ng tin li&#xea;n quan &#x111;&#x1ebf;n h&#x1ecd;c sinh m&#x1ed9;t c&#xe1;ch hi&#x1ec7;u qu&#x1ea3; h&#x1a1;n.  &#x110;&#x1ed3;ng th&#x1edd;i,&#xa; ng&#x1b0;&#x1edd;i qu&#x1ea3;n l&#xfd; c&#x169;ng c&#x1ea7;n l&#xe0;m c&#x1ea7;u n&#x1ed1;i gi&#x1eef;a h&#x1ecd;c sinh v&#xe0; ph&#x1ee5; huynh, th&#xf4;ng&#xa; b&#xe1;o k&#x1ecb;p th&#x1edd;i v&#x1ec1; t&#xec;nh h&#xec;nh h&#x1ecd;c t&#x1ead;p v&#xe0; h&#xe0;nh vi c&#x1ee7;a h&#x1ecd;c sinh &#x111;&#x1ec3; c&#xf9;ng nhau &#xa;t&#xec;m ra gi&#x1ea3;i ph&#xe1;p ph&#xf9; h&#x1ee3;p." noResource="true"/>
+                    <Property name="autoscrolls" type="boolean" value="false"/>
+                    <Property name="cursor" type="java.awt.Cursor" editor="org.netbeans.modules.form.editors2.CursorEditor">
+                      <Color id="Text Cursor"/>
+                    </Property>
+                    <Property name="debugGraphicsOptions" type="int" value="-1"/>
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="jLabel1">
+              <Properties>
+                <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+                  <Image iconType="3" name="/hocsinh/images/download.jpg"/>
+                </Property>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
