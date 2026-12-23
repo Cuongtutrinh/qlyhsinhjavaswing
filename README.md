@@ -181,7 +181,17 @@ Các lớp `Hocsinh`, `Monhoc` và `Diem` đóng vai trò model truyền dữ li
 
 ## Cấu hình cơ sở dữ liệu
 
-Mã nguồn hiện đang dùng cấu hình mặc định trong `DBConnect.java` và một số form xác thực:
+Thiết lập các biến môi trường sau trước khi chạy:
+
+| Biến | Bắt buộc | Ý nghĩa |
+|---|---|---|
+| `QLHS_DB_PASSWORD` | Có | Mật khẩu SQL Server |
+| `QLHS_DB_USER` | Không | Mặc định `sa` |
+| `QLHS_DB_URL` | Không | Chuỗi JDBC, mặc định trỏ tới `localhost:1433/db_qlhs` |
+| `QLHS_MAIL_USER` | Khi dùng OTP | Địa chỉ Gmail gửi OTP |
+| `QLHS_MAIL_APP_PASSWORD` | Khi dùng OTP | App Password của Gmail |
+
+Giá trị mặc định:
 
 ```text
 Server:   localhost
@@ -286,9 +296,7 @@ Hiện repository chưa có tài liệu riêng mô tả phạm vi và dữ liệ
 
 ## Lưu ý bảo mật và vận hành
 
-- **Không nên commit thông tin đăng nhập thật.** Source hiện chứa username/password SQL Server dạng hard-code trong `DBConnect.java` và các form đăng nhập/đăng ký.
-- Source đăng ký tài khoản hiện chứa thông tin Gmail SMTP và App Password. App Password này cần được thu hồi và thay bằng biến môi trường hoặc file cấu hình bên ngoài repository.
-- Nên gom cấu hình database và SMTP vào một lớp cấu hình riêng, đọc từ biến môi trường hoặc file `.properties` không commit.
+- Thông tin SQL Server và Gmail SMTP được đọc từ biến môi trường qua `hocsinh.config.AppConfig`, không lưu trong mã nguồn.
 - Nên đóng `Connection`, `PreparedStatement` và `ResultSet` bằng try-with-resources ở mọi nơi; một số màn hình hiện tự quản lý connection thủ công.
 - Nên dùng một chuẩn đặt tên thống nhất cho class DAO/model, vì hiện có các tên như `qlyhsinh`, `qlydiem` và tên Java chuẩn như `ThongKeDaoImpl`.
 - Cần kiểm tra lại sự khác nhau giữa giá trị giới tính `"Nu"` và nhãn hiển thị `"Nữ"` trong một số màn hình.

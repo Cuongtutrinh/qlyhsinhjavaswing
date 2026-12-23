@@ -285,11 +285,11 @@ public class Dangnhap extends javax.swing.JFrame {
 
     private void connectDB() {
     try {
-        String url = "jdbc:sqlserver://localhost:1433;databaseName=db_qlhs;trustServerCertificate=true";
-        String user = "sa";
-        String password = "REMOVED";
+        String url = hocsinh.config.AppConfig.dbUrl();
+        String user = hocsinh.config.AppConfig.dbUser();
+        String password = hocsinh.config.AppConfig.dbPassword();
         conn = DriverManager.getConnection(url, user, password);
-    } catch (SQLException e) {
+    } catch (SQLException | IllegalStateException e) {
         JOptionPane.showMessageDialog(this, "Lỗi kết nối database: " + e.getMessage());
     }
     }

@@ -1,0 +1,18 @@
+# Build
+build/
+dist/
+*.class
+
+# NetBeans / IDE
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+
+# Cấu hình bí mật
+.env
+*.local.properties
+
+# OS
+.DS_Store
+Thumbs.db

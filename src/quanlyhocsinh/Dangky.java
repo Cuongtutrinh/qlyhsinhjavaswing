@@ -227,8 +227,8 @@ public class Dangky extends javax.swing.JFrame {
     }
     
     private void sendOTPEmail(String email, String otp) {
-        final String username = "cuonggaming210@gmail.com"; // Thay bằng email của bạn
-        final String password = "REMOVED"; // Thay bằng mật khẩu ứng dụng hoặc mật khẩu email của bạn
+        final String username = hocsinh.config.AppConfig.mailUser();
+        final String password = hocsinh.config.AppConfig.mailPassword();
 
         Properties props = new Properties();
         props.put("mail.smtp.auth", "true");
@@ -343,11 +343,11 @@ public class Dangky extends javax.swing.JFrame {
     
     private void connectDB() {
     try {
-        String url = "jdbc:sqlserver://localhost:1433;databaseName=db_qlhs;trustServerCertificate=true";
-        String user = "sa";
-        String password = "REMOVED";
+        String url = hocsinh.config.AppConfig.dbUrl();
+        String user = hocsinh.config.AppConfig.dbUser();
+        String password = hocsinh.config.AppConfig.dbPassword();
         conn = DriverManager.getConnection(url, user, password);
-    } catch (SQLException e) {
+    } catch (SQLException | IllegalStateException e) {
         JOptionPane.showMessageDialog(this, "Lỗi kết nối database: " + e.getMessage());
     }
     }

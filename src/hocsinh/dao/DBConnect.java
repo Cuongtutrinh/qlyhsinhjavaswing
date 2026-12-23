@@ -1,5 +1,6 @@
 package hocsinh.dao;
 
+import hocsinh.config.AppConfig;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -8,7 +9,7 @@ import java.sql.ResultSet;
 
 public class DBConnect {
     // Chuỗi kết nối
-    public static final String connectionUrl = "jdbc:sqlserver://localhost:1433;databaseName=db_qlhs;user=sa;password=REMOVED;trustServerCertificate=true";
+    public static final String connectionUrl = AppConfig.dbUrl();
 
     // Phương thức lấy kết nối đến cơ sở dữ liệu
     public static Connection getDBConnect() {
@@ -18,11 +19,11 @@ public class DBConnect {
             Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
             
             // Kết nối đến cơ sở dữ liệu
-            conn = DriverManager.getConnection(connectionUrl);
+            conn = DriverManager.getConnection(connectionUrl, AppConfig.dbUser(), AppConfig.dbPassword());
             return conn;
         } catch (ClassNotFoundException e) {
             System.out.println("Error: Khong tim thay driver JDBC SQL Server " + e.getMessage());
-        } catch (SQLException e) {
+        } catch (SQLException | IllegalStateException e) {
             System.out.println("Loi ket noi co so du lieu: " + e.getMessage());
         }
         return null;

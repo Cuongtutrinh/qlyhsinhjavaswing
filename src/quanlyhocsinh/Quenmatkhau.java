@@ -264,8 +264,8 @@ public class Quenmatkhau extends javax.swing.JFrame {
     }//GEN-LAST:event_btn_updateActionPerformed
 
     private void sendOTPEmail(String email, String otp) {
-        final String username = "cuonggaming210@gmail.com"; // Thay bằng email của bạn
-        final String password = "REMOVED"; // Thay bằng mật khẩu ứng dụng hoặc mật khẩu email của bạn
+        final String username = hocsinh.config.AppConfig.mailUser();
+        final String password = hocsinh.config.AppConfig.mailPassword();
 
         Properties props = new Properties();
         props.put("mail.smtp.auth", "true");
